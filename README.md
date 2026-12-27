@@ -28,6 +28,13 @@ The whole thing comes up with a single `docker compose up` — a built-in simula
 
 `ESP32` · `MQTT / Mosquitto` · `asyncio` · `Pydantic` · `TimescaleDB` · `Grafana` · `Docker Compose`
 
+### 🖨️ [will-it-print](https://github.com/Micha-JS/will-it-print)
+A command-line checker for 3D-print files.
+
+Reads an STL or 3MF and flags open meshes, thin walls, steep overhangs and long bridges before you slice, with a picture showing where and what to change. Alpha, on [PyPI](https://pypi.org/project/will-it-print/).
+
+`Python` · `NumPy` · `SciPy` · `CLI` · `3D printing`
+
 ---
 
 ## 🛠️ What I work with
