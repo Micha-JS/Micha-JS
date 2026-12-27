@@ -1,6 +1,6 @@
 # Hi, I'm Micha 👋
 
-**Analytics Engineer · Berlin** — I build the pipelines and models that turn messy real-world signals into decisions.
+**Analytics Engineer** — I build the pipelines and models that turn messy real-world signals into decisions.
 
 Business Computer Scientist by training, engineer by practice. Four years of writing code professionally, plus a steady stream of side projects that keep me honest: if a design decision is bad, the sensor on my windowsill or the battery in the basement will tell me within a week.
 
@@ -53,7 +53,3 @@ I also design parametric CAD models and cast concrete bowls from 3D-printed mold
 ⚡ **Fun fact:** I model data, but also clay.
 
 👯 Happy to collaborate on projects around energy, sustainability, or sensors that measure something real.
-
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/michajs/)
