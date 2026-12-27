@@ -53,3 +53,7 @@ I also design parametric CAD models and cast concrete bowls from 3D-printed mold
 ⚡ **Fun fact:** I model data, but also clay.
 
 👯 Happy to collaborate on projects around energy, sustainability, or sensors that measure something real.
+
+---
+
+📫 [LinkedIn](https://www.linkedin.com/in/michajs/)
