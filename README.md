@@ -42,11 +42,12 @@ Reads an STL or 3MF and flags open meshes, thin walls, steep overhangs and long 
 | | |
 |---|---|
 | **Languages** | Python, SQL, a bit of R |
-| **Modelling & analytics** | dbt, dimensional modelling, warehouse design, data tests, pandas, Streamlit |
+| **Modelling & analytics** | dbt, SQLMesh, dimensional modelling, warehouse design, data tests, pandas, Streamlit |
 | **Pipelines** | Dagster, Prefect, ETL/ELT design, idempotent ingestion, MQTT |
-| **Storage** | PostgreSQL, TimescaleDB, Redshift, DuckDB, SQLite |
+| **Storage** | PostgreSQL, TimescaleDB, DuckDB, DuckLake, SQLite |
 | **Engineering** | Docker, Git, GitHub Actions, pytest, type hints, code review |
 | **ML** | scikit-learn, time-series forecasting, feature engineering |
+| **LLM tooling** | Langfuse |
 | **Hardware & IoT** | ESP32, MQTT, ESPHome, CadQuery, FDM printing |
 
 ---
