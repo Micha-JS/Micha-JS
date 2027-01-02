@@ -2,7 +2,7 @@
 
 **Analytics Engineer** — I build data pipelines and the tested models on top of them, from the raw source to the number someone decides with.
 
-Business Computer Scientist by training, with four years of writing code professionally. I work across analytics engineering and data engineering, and I treat both as software: typed, tested, reviewed and reproducible.
+Business Computer Scientist by training, writing code professionally since 2023. I work across analytics engineering and data engineering, and I treat both as software: typed, tested, reviewed and reproducible.
 
 The projects below show one side each: modelling and analytics, a streaming pipeline, and a published Python package.
 
