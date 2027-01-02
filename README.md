@@ -1,35 +1,35 @@
 # Hi, I'm Micha 👋
 
-**Analytics Engineer** — I build the pipelines and models that turn messy real-world signals into decisions.
+**Analytics Engineer** — I build data pipelines and the tested models on top of them, from the raw source to the number someone decides with.
 
-Business Computer Scientist by training, engineer by practice. Four years of writing code professionally, plus a steady stream of side projects that keep me honest: if a design decision is bad, the sensor on my windowsill or the battery in the basement will tell me within a week.
+Business Computer Scientist by training, writing code professionally since 2023. I work across analytics engineering and data engineering, and I treat both as software: typed, tested, reviewed and reproducible.
 
-My work sits where data engineering, analytics and physical systems overlap — energy markets, home telemetry, and anything where a measurement eventually has to justify itself against reality.
+The projects below show one side each: modelling and analytics, a streaming pipeline, and a published Python package.
 
 ---
 
 ## 🔭 Featured projects
 
 ### ⚡ [energy-platform](https://github.com/Micha-JS/energy-platform)
-An end-to-end data platform for the German electricity market.
+A data platform for the German electricity market that asks: is it worth letting a forecast decide when a home battery charges?
 
-Ingests public market data (SMARD, ENTSO-E) and PV/battery telemetry into a modelled warehouse, then puts it to work: a **battery dispatch optimizer**, **tariff counterfactuals** ("what would this household have paid on a dynamic tariff?"), and a **forecasting layer** for generation and load.
+Dagster loads day-ahead prices (SMARD) and weather into Postgres, and dbt turns them into tested marts. On top sit a **battery dispatch optimizer**, **tariff comparisons** and **forecasts** for solar generation and load, shown in a Streamlit dashboard. In the demo the answer is no, and the README explains why.
 
-Built the way I'd build it at work — typed, tested, CI green from the first commit, one milestone per pull request. Ships with synthetic sample data, so you can clone it and have the full stack running without any credentials.
+Household and battery data are synthetic, so you can clone it and run the full stack without any credentials.
 
-`Python` · `SQL` · `dbt-style modelling` · `Docker` · `optimization` · `time-series forecasting`
+`dbt` · `SQL` · `Python` · `Dagster` · `PostgreSQL` · `Streamlit` · `Docker` · `optimization` · `forecasting`
 
 ### 🌱 [planter-telemetry](https://github.com/Micha-JS/planter-telemetry)
-A complete IoT telemetry pipeline, from microcontroller to dashboard.
+A streaming pipeline for plant sensors, from MQTT message to dashboard, that predicts when a planter runs dry.
 
-ESP32 sensor pods publish over MQTT into an async ingestion service that validates every payload against a schema before it touches storage. Data lands in a time-series database and surfaces through provisioned dashboards. Ingestion is idempotent, so replays and duplicate deliveries are a non-event.
+An async Python service checks every message against a schema, sets broken ones aside and stores the rest in TimescaleDB. Duplicates and replays change nothing, and CI proves it. Grafana dashboards are set up entirely from code.
 
-The whole thing comes up with a single `docker compose up` — a built-in simulator generates realistic sensor traffic, so real hardware is optional. The analytics layer forecasts when a reservoir runs dry and warns before it happens, rather than after.
+It starts with a single `docker compose up`. A simulator provides the sensor data by default; real ESP32 hardware can be connected.
 
-`ESP32` · `MQTT / Mosquitto` · `asyncio` · `Pydantic` · `TimescaleDB` · `Grafana` · `Docker Compose`
+`Python` · `asyncio` · `MQTT` · `Pydantic` · `TimescaleDB` · `Grafana` · `Docker Compose`
 
 ### 🖨️ [will-it-print](https://github.com/Micha-JS/will-it-print)
-A command-line checker for 3D-print files.
+A Python package and command-line tool that checks 3D-print files.
 
 Reads an STL or 3MF and flags open meshes, thin walls, steep overhangs and long bridges before you slice, with a picture showing where and what to change. Alpha, on [PyPI](https://pypi.org/project/will-it-print/).
 
@@ -42,11 +42,12 @@ Reads an STL or 3MF and flags open meshes, thin walls, steep overhangs and long 
 | | |
 |---|---|
 | **Languages** | Python, SQL, a bit of R |
-| **Data & analytics** | pandas, NumPy, Plotly, dimensional modelling, warehouse design |
-| **Pipelines** | ETL/ELT design, idempotent ingestion, orchestration, systemd timers |
-| **Storage** | PostgreSQL, TimescaleDB, SQLite, DuckDB |
-| **Engineering** | Docker, Git, CI/CD, pytest, type hints, code review |
+| **Modelling & analytics** | dbt, SQLMesh, dimensional modelling, warehouse design, data tests, pandas, Streamlit |
+| **Pipelines** | Dagster, Prefect, ETL/ELT design, idempotent ingestion, MQTT |
+| **Storage** | PostgreSQL, TimescaleDB, DuckDB, DuckLake, SQLite |
+| **Engineering** | Docker, Git, GitHub Actions, pytest, type hints, code review |
 | **ML** | scikit-learn, time-series forecasting, feature engineering |
+| **LLM tooling** | Langfuse |
 | **Hardware & IoT** | ESP32, MQTT, ESPHome, CadQuery, FDM printing |
 
 ---
